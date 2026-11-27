@@ -4,7 +4,7 @@ Developer in Almaty, Kazakhstan. Mostly Python (FastAPI) and TypeScript (Next.js
 
 ## Stack
 
-- Languages: Python, TypeScript, JavaScript, Go, Rust, SQL
+- Languages: Python, TypeScript, JavaScript, Go, SQL
 - Backend: FastAPI, NestJS, Gin, Chi, REST, webhooks, WebSocket, RabbitMQ, BullMQ
 - Frontend: Next.js, React, Nuxt, Tailwind CSS
 - Databases: PostgreSQL, MongoDB, MySQL, Redis
