@@ -1,6 +1,6 @@
 # Tashmit Mussayev
 
-Fullstack developer in Almaty, Kazakhstan. Mostly Python (FastAPI) and TypeScript (Next.js, React) on PostgreSQL. I also write Go.
+Developer in Almaty, Kazakhstan. Mostly Python (FastAPI) and TypeScript (Next.js, React) on PostgreSQL. I also write Go.
 
 ## Stack
 
